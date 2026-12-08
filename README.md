@@ -1,4 +1,6 @@
-# KIE Reviewed
+# OCRBench KIE Reviewed
+
+Community-reviewed OCRBench v2 KIE annotations and a standalone evaluator, with documented corrections, exclusions, and field-level scoring policies. Unofficial.
 
 **经过针对性人工复核的 OCRBench v2 KIE 标注，以及可独立运行的确定性评分器。**
 
