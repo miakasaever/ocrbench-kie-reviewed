@@ -1,0 +1,1355 @@
+[
+  {
+    "id": "v2-00500",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00500",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00504",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00511",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00511",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00513",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00513",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00513",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00519",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00519",
+    "field": "审 核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00519",
+    "field": "批 准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00523",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00523",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00524",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00524",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00529",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00532",
+    "field": "备注",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00532",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00532",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00541",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00542",
+    "field": "授权人签字",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00554",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00554",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00554",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00555",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00566",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00566",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00575",
+    "field": "到达站",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00575",
+    "field": "日期",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00575",
+    "field": "金额",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00575",
+    "field": "始发站",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00576",
+    "field": "签名",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00603",
+    "field": "签发报告",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00608",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00612",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00614",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00614",
+    "field": "备注",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00616",
+    "field": "编制/主编",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00630",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00635",
+    "field": "签名",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00637",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00657",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00657",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00657",
+    "field": "金额",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00658",
+    "field": "金额",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00664",
+    "field": "签发",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00676",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00676",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00689",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00689",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00689",
+    "field": "检主",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00693",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00693",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00693",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00696",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00713",
+    "field": "核审",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00713",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00716",
+    "field": "备 注",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00729",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00737",
+    "field": "备注",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00737",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00746",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00752",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00752",
+    "field": "编制",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00756",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00762",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00772",
+    "field": "到达站",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00778",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00778",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00793",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00805",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00805",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00805",
+    "field": "备注",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00808",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00816",
+    "field": "审查",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00816",
+    "field": "备注",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00816",
+    "field": "校核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00816",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00825",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00825",
+    "field": "审 核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00825",
+    "field": "主 检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00828",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00844",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00845",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00845",
+    "field": "检验单位(检验报告专用章)",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00845",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00845",
+    "field": "主检",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00870",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00876",
+    "field": "审核",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00876",
+    "field": "批准",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "###"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00884",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00884",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00886",
+    "field": "出口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00886",
+    "field": "入口",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00889",
+    "field": "金额",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00893",
+    "field": "金额",
+    "kind": "human_placeholder_policy",
+    "before": [
+      "#"
+    ],
+    "after": [
+      ""
+    ],
+    "feedback": "items 6/8/9 and previously approved ### blanks"
+  },
+  {
+    "id": "v2-00920",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "606145"
+    ],
+    "after": [
+      "606 kJ / 145 kcal"
+    ]
+  },
+  {
+    "id": "v2-00925",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "8119"
+    ],
+    "after": [
+      "81 kJ / 19 kcal"
+    ]
+  },
+  {
+    "id": "v2-00934",
+    "kind": "question_and_keys_changed",
+    "feedback_item": 1,
+    "old_question": "Find out the value of 'Calories/Energy % daily value/intake', 'Sodium % daily value/intake', 'Carbohydrate % daily value/intake', 'Protein % daily value/intake' stated in the image. Extract the required information using the text in the image directly, and return the result in a dict with keys 'CE-D', 'SO-D', 'CAR-D', 'PRO-D'. Your answer should be in the JSON format:\n{\n    \"key1\": \"..\",  # The firt key and value\n    \"key2\": \"..\"     # The second key and value\n    ..\n}\n",
+    "new_question": "Extract the Calories/Energy, Sodium, Carbohydrate and Protein amounts per 100g shown in the image (not percentages of daily intake). Return JSON with keys \"CE-P1\", \"SO-P1\", \"CAR-P1\", \"PRO-P1\". Use the displayed values and units where present.",
+    "key_mapping": {
+      "CE-D": "CE-P1",
+      "SO-D": "SO-P1",
+      "CAR-D": "CAR-P1",
+      "PRO-D": "PRO-P1"
+    }
+  },
+  {
+    "id": "v2-00968",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "1371326"
+    ],
+    "after": [
+      "1371 kJ / 326 kcal"
+    ]
+  },
+  {
+    "id": "v2-00968",
+    "field": "CE-PS",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "1543366"
+    ],
+    "after": [
+      "1543 kJ / 366 kcal"
+    ]
+  },
+  {
+    "id": "v2-00978",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "1100262"
+    ],
+    "after": [
+      "1100 kJ / 262 kcal"
+    ]
+  },
+  {
+    "id": "v2-00983",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "597141"
+    ],
+    "after": [
+      "597 kJ / 141 kcal"
+    ]
+  },
+  {
+    "id": "v2-00993",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "608144"
+    ],
+    "after": [
+      "608 kJ / 144 kcal"
+    ]
+  },
+  {
+    "id": "v2-00993",
+    "field": "CE-PS",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "759180"
+    ],
+    "after": [
+      "759 kJ / 180 kcal"
+    ]
+  },
+  {
+    "id": "v2-01021",
+    "field": "TF-PS",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "22 g"
+    ],
+    "after": [
+      "2.2g"
+    ]
+  },
+  {
+    "id": "v2-01021",
+    "field": "SS",
+    "kind": "human_16g",
+    "before": [
+      "approx 18g (1 basket)"
+    ],
+    "after": [
+      "approx 16g (1 basket)",
+      "16g (1 basket)",
+      "16g"
+    ]
+  },
+  {
+    "id": "v2-01102",
+    "field": "TF-PS",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "22g"
+    ],
+    "after": [
+      "2.2g"
+    ]
+  },
+  {
+    "id": "v2-01102",
+    "field": "SS",
+    "kind": "human_16g",
+    "before": [
+      "approx 18g (1 basket)"
+    ],
+    "after": [
+      "approx 16g (1 basket)",
+      "16g (1 basket)",
+      "16g"
+    ]
+  },
+  {
+    "id": "v2-01137",
+    "field": "CE-P1",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "1693398"
+    ],
+    "after": [
+      "1693 kJ / 398 kcal"
+    ]
+  },
+  {
+    "id": "v2-01137",
+    "field": "CE-PS",
+    "kind": "human_accepted_value_revision",
+    "before": [
+      "8520"
+    ],
+    "after": [
+      "85 kJ / 20 kcal"
+    ]
+  },
+  {
+    "id": "v2-01282",
+    "kind": "duplicate_exclusion",
+    "canonical_id": "v2-00908",
+    "field_aliases_unified": true
+  },
+  {
+    "id": "v2-01237",
+    "kind": "duplicate_exclusion",
+    "canonical_id": "v2-00944",
+    "field_aliases_unified": true
+  },
+  {
+    "id": "v2-01102",
+    "kind": "duplicate_exclusion",
+    "canonical_id": "v2-01021",
+    "field_aliases_unified": true
+  },
+  {
+    "id": "v2-01225",
+    "kind": "duplicate_exclusion",
+    "canonical_id": "v2-01211",
+    "field_aliases_unified": true
+  },
+  {
+    "id": "v2-01291",
+    "kind": "duplicate_exclusion",
+    "canonical_id": "v2-01239",
+    "field_aliases_unified": true
+  }
+]

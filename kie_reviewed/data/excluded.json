@@ -1,0 +1,26 @@
+{
+  "v2-00657": {
+    "reason": "human_confirmed_unreadable",
+    "feedback_item": 7
+  },
+  "v2-01282": {
+    "reason": "same_image_and_question_duplicate",
+    "canonical_id": "v2-00908"
+  },
+  "v2-01237": {
+    "reason": "same_image_and_question_duplicate",
+    "canonical_id": "v2-00944"
+  },
+  "v2-01102": {
+    "reason": "same_image_and_question_duplicate",
+    "canonical_id": "v2-01021"
+  },
+  "v2-01225": {
+    "reason": "same_image_and_question_duplicate",
+    "canonical_id": "v2-01211"
+  },
+  "v2-01291": {
+    "reason": "same_image_and_question_duplicate",
+    "canonical_id": "v2-01239"
+  }
+}

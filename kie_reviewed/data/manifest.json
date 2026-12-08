@@ -1,0 +1,28 @@
+{
+  "protocol": "kie-reviewed-2",
+  "release": "0.1.0",
+  "upstream": {
+    "repository": "https://github.com/Yuliang-Liu/MultimodalOCR",
+    "code_commit": "5770b5c93855027207b3d6511f11d108853a18c3",
+    "dataset": "https://huggingface.co/datasets/ling99/OCRBench_v2",
+    "revision": "c7e7cdf23bdb6774661e9b0caf0d9935a42feb8b",
+    "license_declared": "MIT"
+  },
+  "original_kie_questions": 800,
+  "questions": 794,
+  "cohorts": {
+    "v2_cn": 399,
+    "v2_en": 395
+  },
+  "images_included": false,
+  "human_review_scope": "Targeted 14-item user review, not independent review of every field. # to blank is an approved evaluation convention.",
+  "requires_new_inference": [
+    "v2-00934"
+  ],
+  "original_v1_not_redistributed": true,
+  "files": {
+    "reviewed-v2.jsonl": "7924e699fc3452ff0f5f3bc480ae95707ba52b630de6392ef2d474b5c7e70966",
+    "excluded.json": "3b2788ca6323f1b66156be3d69a72b64c6eeba6118daa7c18ea4b0d04256b686",
+    "changes.json": "e9cfd579c723b6978e3384ba1cf3512476fcb72b9a2eaafbc0e78be8cefe3fa2"
+  }
+}

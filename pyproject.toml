@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kie-reviewed"
+version = "0.1.0"
+description = "Human-reviewed OCRBench KIE annotations and explicit field-level scoring"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+readme = "README.md"
+dependencies = []
+
+[project.optional-dependencies]
+images = ["pyarrow>=10"]
+
+[project.scripts]
+kie-reviewed = "kie_reviewed.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["kie_reviewed*"]
+
+[tool.setuptools.package-data]
+kie_reviewed = ["data/*.json", "data/*.jsonl", "data/*.txt"]
